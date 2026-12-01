@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>社長の作戦シート（スマホ版）｜社長のお金の勉強会</title>
+<meta name="description" content="来年、何からやるか。守る・攻める・新しくやる、の3つの列から選ぶシートです。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="社長の作戦シート（スマホ版）｜社長のお金の勉強会">
+<meta property="og:description" content="来年、何からやるか。守る・攻める・新しくやる、の3つの列から選ぶシートです。">
+<meta property="og:image" content="https://go.fulfull.jp/ashigarakami-seminar/img/ogp.jpg">
+<meta property="og:url" content="https://go.fulfull.jp/ashigarakami-seminar/sakusen/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--teal:#0E7C86;--teal-d:#0a5f67;--teal-l:#e5f2f3;--coral:#C4552B;--coral-l:#FCEDE8;--gold:#D9A441;--gold-d:#9a6d17;--gold-l:#fbf1dc;
+    --ink:#1f2d33;--soft:#4b5a60;--paper:#fffdf8;--line:#e6dfcf;--green:#06C755;
+    --maru:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{color-scheme:light}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--maru);font-size:18px;font-weight:500;line-height:1.8;font-feature-settings:"palt" 1}
+  button,input{font:inherit;color:inherit}
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px}
+  .nb{display:inline-block}
+  .top{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;gap:10px;min-height:50px}
+  .top .brand{font-weight:900;font-size:15px;color:var(--teal);letter-spacing:.04em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top .cnt{font-weight:900;font-size:15px;color:var(--gold-d);white-space:nowrap}
+  .hero{position:relative;border-radius:22px;overflow:hidden;background:#f6efdc;box-shadow:0 10px 28px rgba(14,124,134,.12);margin-top:16px}
+  .hero img{display:block;width:100%;height:auto;aspect-ratio:1600/1066;object-fit:cover}
+  .hero .ttl{position:absolute;left:0;top:0;bottom:0;width:66%;padding:16px 40px 16px 16px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(90deg,rgba(255,250,235,.96) 0%,rgba(255,250,235,.9) 62%,rgba(255,250,235,0) 100%)}
+  .hero .eb{font-size:13.5px;font-weight:900;color:var(--teal);line-height:1.4}
+  .hero h1{margin:4px 0 0;font-size:clamp(22px,6.4vw,31px);line-height:1.38;font-weight:900}
+  .hero h1 em{font-style:normal;color:var(--teal)}
+  .lead{margin:16px 0 0;font-size:18.5px}
+  .leg{display:grid;gap:8px;margin-top:14px}
+  .leg div{display:flex;align-items:center;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:8px 14px;font-weight:900;font-size:17px;line-height:1.4}
+  .leg b{flex:0 0 38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:22px;background:var(--teal)}
+  .leg .a b{background:var(--coral)} .leg .s b{background:var(--gold-d)}
+  .leg small{display:block;font-size:14.5px;font-weight:700;color:var(--soft)}
+  .mine{display:flex;gap:10px;align-items:center;margin-top:14px;background:var(--gold-l);border-radius:16px;padding:12px 14px;font-size:16.5px;line-height:1.65;font-weight:700}
+  .mine img{width:54px;height:auto;flex:0 0 auto}
+  .grp{margin-top:22px;border:2.5px solid var(--teal);border-radius:20px;overflow:hidden;background:#fff}
+  .grp h2{margin:0;background:var(--teal);color:#fff;font-size:22px;font-weight:900;padding:6px 16px;line-height:1.5}
+  .grp.b{border-color:var(--coral)} .grp.b h2{background:var(--coral)}
+  .grp.c{border-color:var(--gold-d)} .grp.c h2{background:var(--gold-d)}
+  .it{display:flex;align-items:center;gap:10px;padding:9px 10px 9px 12px;border-top:1px dashed var(--line)}
+  .it:first-of-type{border-top:0}
+  .it .mk{flex:0 0 54px;height:54px;border-radius:14px;border:2.5px solid #9aa9ad;background:#fff;font-size:30px;font-weight:900;line-height:1;display:flex;align-items:center;justify-content:center;cursor:pointer;color:transparent}
+  .it .mk[data-v="1"]{border-color:var(--teal);background:var(--teal-l);color:var(--teal)}
+  .it .mk[data-v="2"]{border-color:var(--coral);background:var(--coral-l);color:var(--coral)}
+  .it .nm{flex:1;font-size:17px;font-weight:900;line-height:1.45}
+  .it .st{flex:0 0 46px;height:46px;border-radius:50%;border:2px solid var(--line);background:#fff;font-size:24px;line-height:1;color:#c9c2b0;cursor:pointer}
+  .it .st[aria-pressed="true"]{background:var(--gold-l);border-color:var(--gold);color:var(--gold-d)}
+  .card{margin-top:22px;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:16px 16px 18px;box-shadow:0 6px 18px rgba(14,124,134,.07)}
+  .card h3{margin:0;font-size:21px;font-weight:900;line-height:1.5;display:flex;align-items:center;gap:8px}
+  .card h3 i{font-style:normal;flex:0 0 34px;height:34px;border-radius:50%;background:var(--coral);color:#fff;font-size:19px;display:flex;align-items:center;justify-content:center}
+  .card.s h3 i{background:var(--gold-d)}
+  .pick{margin:10px 0 0;font-size:20px;font-weight:900;color:var(--coral);background:var(--coral-l);border-radius:14px;padding:10px 14px;line-height:1.5;min-height:50px}
+  .pick.none{color:var(--soft);font-weight:700;font-size:16.5px;background:#f6f3ea}
+  .fld{display:block;margin-top:12px;font-size:15.5px;font-weight:900;color:var(--teal-d)}
+  .fld input{display:block;width:100%;margin-top:4px;border:2px solid var(--line);border-radius:14px;padding:10px 14px;font-size:18px;font-weight:700;background:#fff;min-height:52px}
+  .fld input:focus{outline:3px solid var(--gold);border-color:var(--gold)}
+  .ex{margin:10px 0 0;font-size:15.5px;line-height:1.7;color:var(--soft);font-weight:700}
+  .stars{margin:10px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .stars li{font-size:16.5px;font-weight:900;background:var(--gold-l);border:1.5px solid var(--gold);border-radius:999px;padding:3px 14px}
+  .btn{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;min-height:64px;border:0;border-radius:999px;background:var(--teal);color:#fff;font-size:20px;font-weight:900;letter-spacing:.03em;cursor:pointer;text-decoration:none;box-shadow:0 8px 18px rgba(14,124,134,.22);margin-top:14px;text-align:center;line-height:1.35;padding:8px 18px}
+  .btn:active{transform:scale(.98)}
+  .btn.cv{background:var(--green);box-shadow:0 8px 18px rgba(6,199,85,.28)}
+  .btn.line{background:#fff;color:var(--teal-d);border:2.5px solid var(--teal);box-shadow:none}
+  .btn .two{display:flex;flex-direction:column}
+  .btn .two small{font-size:14.5px;font-weight:700;opacity:.95}
+  .shot{display:none;margin-top:10px;background:var(--teal-l);border-radius:14px;padding:12px 14px;font-size:15.5px;line-height:1.7;font-weight:700}
+  .shot.show{display:block}
+  .redo{display:block;margin:18px auto 0;background:none;border:0;color:var(--soft);font-size:15.5px;font-weight:700;text-decoration:underline;cursor:pointer;min-height:44px}
+  .foot{margin:28px 0 40px;text-align:center;font-size:14.5px;color:var(--soft);line-height:1.7;font-weight:700}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap"><div class="brand">社長のお金の勉強会｜作戦シート</div><div class="cnt" id="cnt"></div></div>
+</header>
+
+<main class="wrap">
+  <noscript><p class="card">このページは JavaScript を使っています。<br>紙の作戦シートでもお書きいただけます。</p></noscript>
+
+  <div class="hero">
+    <img src="img/cover.jpg" alt="" width="960" height="640">
+    <div class="ttl">
+      <div class="eb">第1回　社長の作戦シート</div>
+      <h1>来年、<br><em>何からやる？</em></h1>
+    </div>
+  </div>
+  <p class="lead">守る・攻める・新しくやる。<br>3つの列から、気になるものを<br>タップするだけです。</p>
+  <div class="leg">
+    <div><b>○</b><span>やりたい<small>左の四角を1回タップ（いくつでも）</small></span></div>
+    <div class="a"><b>◎</b><span>いちばん先にやる<small>もう1回タップ（1つだけ）</small></span></div>
+    <div class="s"><b>★</b><span>森川に聞きたい<small>右の星をタップ（いくつでも）</small></span></div>
+  </div>
+  <div class="mine"><img src="img/mascot_point.webp" alt="" width="54" height="65"><span>数字は書きません。<br>正解もありません。</span></div>
+
+  <div id="list"></div>
+
+  <div class="card">
+    <h3><i>◎</i>今日の一歩</h3>
+    <p class="pick none" id="pick">まだ◎がありません。<br>いちばん先にやるものを、2回タップしてください。</p>
+    <label class="fld">まず、やること<input type="text" id="step" autocomplete="off" enterkeyhint="done" placeholder="例：去年の新しいお客さんの数を数える"></label>
+    <label class="fld">やる日<input type="text" id="day" autocomplete="off" enterkeyhint="done" placeholder="例：12月5日"></label>
+    <p class="ex">次の2回目（12月8日）までに、<br>一歩だけ進めてみましょう。</p>
+  </div>
+
+  <div class="card s">
+    <h3><i>★</i>森川に聞きたいこと</h3>
+    <ul class="stars" id="stars"></ul>
+    <p class="ex" id="starsNone">★をつけた所が、ここに並びます。<br>そのまま、個別相談で聞けます。</p>
+  </div>
+
+  <button type="button" class="btn line" id="shotBtn">📸 この画面をスクショして保存</button>
+  <div class="shot" id="shot"><b>iPhone</b>：右横のボタンと、音量を上げるボタンを同時に押す<br><b>Android</b>：電源ボタンと、音量を下げるボタンを同時に押す</div>
+  <a class="btn cv" href="../soudan/?ref=sakusen"><span class="two">個別相談（60分）を予約する<small>★をつけた所を、御社の場合で一緒に</small></span></a>
+  <a class="btn" href="../apply/?ref=sakusen"><span class="two">第2回・第3回に申し込む<small>12/8（火）・12/11（金）15:00〜</small></span></a>
+  <button type="button" class="redo" id="redo">全部消して、やり直す</button>
+
+  <p class="foot">社長のお金の勉強会<br>共催：足柄上商工会・<br><span class="nb">東京海上日動火災保険株式会社</span><br>運営：fulfull株式会社</p>
+</main>
+
+<script>
+(function(){
+  var G=[
+    {k:'a',t:'守る',items:['働けなくなったときの備え','会社の保障の見直し','自分の退職金づくり','家族に伝えておくこと']},
+    {k:'b',t:'攻める',items:['新しいお客さんを増やす','値決め・新しい商品','自分の資産を増やす','社員への投資']},
+    {k:'c',t:'新しくやる',items:['AIを仕事に入れる','SNS・Webで発信する','事務・経理を楽にする','土地・建物を活かす']}
+  ];
+  var KEY='ashi_sakusen_1', st={m:{},s:{},step:'',day:''};
+  try{var o=JSON.parse(localStorage.getItem(KEY)||'null'); if(o&&o.m) st=o;}catch(e){}
+  function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
+  var list=document.getElementById('list'), SYM=['','○','◎'];
+  G.forEach(function(g){
+    var sec=document.createElement('section'); sec.className='grp '+g.k;
+    var h=document.createElement('h2'); h.textContent=g.t; sec.appendChild(h);
+    g.items.forEach(function(nm,i){
+      var id=g.k+i, row=document.createElement('div'); row.className='it';
+      var mk=document.createElement('button'); mk.type='button'; mk.className='mk'; mk.dataset.id=id;
+      var lb=document.createElement('span'); lb.className='nm'; lb.textContent=nm;
+      var sb=document.createElement('button'); sb.type='button'; sb.className='st'; sb.dataset.id=id; sb.textContent='★';
+      row.appendChild(mk); row.appendChild(lb); row.appendChild(sb); sec.appendChild(row);
+    });
+    list.appendChild(sec);
+  });
+  function name(id){var g=G.filter(function(x){return x.k===id[0];})[0]; return g.items[+id.slice(1)];}
+  function draw(){
+    var n=0, top='', stars=[];
+    [].forEach.call(document.querySelectorAll('.mk'),function(b){
+      var v=st.m[b.dataset.id]||0; b.dataset.v=v; b.textContent=SYM[v]||'○';
+      b.setAttribute('aria-label',name(b.dataset.id)+'：'+(v===2?'いちばん先にやる':v===1?'やりたい':'しるしなし'));
+      if(v) n++; if(v===2) top=name(b.dataset.id);
+    });
+    [].forEach.call(document.querySelectorAll('.st'),function(b){
+      var on=!!st.s[b.dataset.id]; b.setAttribute('aria-pressed',on?'true':'false');
+      b.setAttribute('aria-label',name(b.dataset.id)+'：森川に聞きたい');
+      if(on) stars.push(name(b.dataset.id));
+    });
+    var p=document.getElementById('pick');
+    if(top){p.textContent='◎ '+top; p.classList.remove('none');}
+    else{p.innerHTML='まだ◎がありません。<br>いちばん先にやるものを、2回タップしてください。'; p.classList.add('none');}
+    var ul=document.getElementById('stars'); ul.innerHTML='';
+    stars.forEach(function(s){var li=document.createElement('li'); li.textContent='★ '+s; ul.appendChild(li);});
+    document.getElementById('starsNone').style.display=stars.length?'none':'';
+    document.getElementById('cnt').textContent=n?('しるし '+n+'こ'):'';
+  }
+  list.addEventListener('click',function(e){
+    var mk=e.target.closest('.mk'), sb=e.target.closest('.st');
+    if(mk){
+      var id=mk.dataset.id, v=((st.m[id]||0)+1)%3;
+      if(v===2){ for(var k in st.m){ if(st.m[k]===2) st.m[k]=1; } }
+      st.m[id]=v; save(); draw();
+    }
+    if(sb){ st.s[sb.dataset.id]=!st.s[sb.dataset.id]; save(); draw(); }
+  });
+  var stepI=document.getElementById('step'), dayI=document.getElementById('day');
+  stepI.value=st.step||''; dayI.value=st.day||'';
+  stepI.addEventListener('input',function(){st.step=stepI.value; save();});
+  dayI.addEventListener('input',function(){st.day=dayI.value; save();});
+  document.getElementById('shotBtn').addEventListener('click',function(){document.getElementById('shot').classList.toggle('show');});
+  document.getElementById('redo').addEventListener('click',function(){
+    if(!confirm('しるしと入力を、全部消します。よろしいですか？')) return;
+    st={m:{},s:{},step:'',day:''}; save(); stepI.value=''; dayI.value=''; draw(); window.scrollTo(0,0);
+  });
+  draw();
+})();
+</script>
+</body>
+</html>
