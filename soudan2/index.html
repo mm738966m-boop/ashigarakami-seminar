@@ -438,7 +438,7 @@
   }
   next.addEventListener('click',function(){
     if(sending) return;
-    if(!inForm){ form1.scrollIntoView({behavior:'smooth',block:'start'}); return; }
+    if(!inForm){ form1.scrollIntoView({behavior:'smooth',block:'start'}); setTimeout(function(){ if(form1.getBoundingClientRect().top>window.innerHeight*0.5){ form1.scrollIntoView(); } mode(); },1100); return; }
     if(!check()) return;
     var num=many('num')||'指定なし'; if(top) num='◎'+top+'／★'+num;
     var data={type:'soudan',ref:ref,name:v('name'),biz:v('biz'),tel:v('tel'),mail:v('mail'),how:many('how'),when:many('when')||'指定なし',num:num,note:v('note'),website:(f.elements.website.value||'')};
@@ -453,12 +453,17 @@
     var a=document.getElementById('a1'); a.innerHTML=(msg?esc(msg):'送信できませんでした。<br>通信の状態をご確認のうえ、もう一度お試しください。'); a.classList.add('show'); a.scrollIntoView({behavior:'smooth',block:'center'});
   }
 
-  /* 読み進めると、ふわっと出る */
+  /* 読み進めると、ふわっと出る（スクロールの位置で出す。動かない端末でも、2.5秒後には全部出す） */
   var rv=[].slice.call(document.querySelectorAll('.rv'));
-  if('IntersectionObserver' in window){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
-    rv.forEach(function(el){io.observe(el);});
-  } else rv.forEach(function(el){el.classList.add('in');});
+  function reveal(all){
+    rv=rv.filter(function(el){
+      if(all===true||el.getBoundingClientRect().top<window.innerHeight*0.94){el.classList.add('in'); return false;}
+      return true;
+    });
+  }
+  window.addEventListener('scroll',reveal,{passive:true}); window.addEventListener('resize',reveal); reveal();
+  if(document.visibilityState==='hidden') reveal(true);
+  document.addEventListener('visibilitychange',reveal);
 })();
 </script>
 </body>
