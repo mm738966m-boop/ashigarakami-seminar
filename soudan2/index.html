@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>個別相談（60分）のご予約｜社長のお金の勉強会</title>
+<meta name="description" content="作戦シートで★をつけた所を、御社の場合で。60分のあと、社長のお金の地図を1枚にしてお渡しします。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="★をつけた所が、御社だけの地図になる。｜個別相談（60分）">
+<meta property="og:description" content="作戦シートで★をつけた所を、御社の場合で。60分のあと、社長のお金の地図を1枚にしてお渡しします。">
+<meta property="og:image" content="https://go.fulfull.jp/ashigarakami-seminar/img/ogp.jpg">
+<meta property="og:url" content="https://go.fulfull.jp/ashigarakami-seminar/soudan/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="noindex">
+<script>document.documentElement.className='js';</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{--teal:#0E7C86;--teal-d:#0a5f67;--teal-l:#e5f2f3;--coral:#C4552B;--coral-l:#FCEDE8;--gold:#D9A441;--gold-d:#9a6d17;--gold-l:#fbf1dc;
+    --ink:#1f2d33;--soft:#4b5a60;--paper:#fffdf8;--line:#e6dfcf;--green:#06C755;--green2:#05b34c;--err:#b3261e;
+    --maru:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Meiryo",sans-serif}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html{color-scheme:light;scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--maru);font-size:18px;font-weight:500;line-height:1.8;font-feature-settings:"palt" 1;overflow-x:hidden}
+  button,input,textarea{font:inherit;color:inherit}
+  img{max-width:100%}
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px}
+  .nb{display:inline-block}
+  .top{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;gap:10px;min-height:50px}
+  .top .brand{font-weight:900;font-size:15px;color:var(--teal);letter-spacing:.04em;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .top .cnt{font-weight:900;font-size:15px;color:var(--gold-d);white-space:nowrap}
+
+  /* 動き */
+  .js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none} html{scroll-behavior:auto}}
+
+  /* 表紙 */
+  .hero{position:relative;border-radius:22px;overflow:hidden;background:#f6efdc;box-shadow:0 10px 28px rgba(14,124,134,.14);margin-top:16px}
+  .hero img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}
+  .hero .bdg{position:absolute;left:12px;top:12px;background:var(--coral);color:#fff;font-weight:900;font-size:15.5px;line-height:1;border-radius:999px;padding:9px 16px;box-shadow:0 4px 12px rgba(196,85,43,.35)}
+  .hero .bdg b{font-size:21px;margin:0 2px}
+  .eb{margin:18px 0 0;font-size:15px;font-weight:900;color:var(--teal);letter-spacing:.04em}
+  h1{margin:4px 0 0;font-size:clamp(29px,8.4vw,38px);line-height:1.36;font-weight:900;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--teal);background:linear-gradient(transparent 68%,#f6dfa6 68%)}
+  h1 .st{color:var(--gold)}
+  .lead{margin:14px 0 0;font-size:18.5px;line-height:1.85}
+  .lead b{font-weight:900;color:var(--teal-d)}
+  .facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+  .facts div{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:10px 4px 9px;text-align:center;font-size:14.5px;font-weight:900;line-height:1.4;color:var(--teal-d)}
+  .facts i{display:block;font-style:normal;font-size:24px;line-height:1.2}
+
+  .sec{margin-top:44px}
+  .sec h2{margin:0;font-size:25px;font-weight:900;line-height:1.45}
+  .sec h2 em{font-style:normal;color:var(--teal)}
+  .sec .sub{margin:6px 0 0;font-size:16.5px;color:var(--soft);font-weight:700;line-height:1.7}
+  .kick{display:inline-block;font-size:14.5px;font-weight:900;color:#fff;background:var(--teal);border-radius:999px;padding:1px 14px;margin-bottom:8px;letter-spacing:.06em}
+  .kick.g{background:var(--gold-d)} .kick.c{background:var(--coral)}
+
+  /* 4人の社長のふきだし */
+  .talk{display:flex;gap:10px;align-items:flex-start;margin-top:16px}
+  .talk.r{flex-direction:row-reverse}
+  .talk .who{flex:0 0 64px;text-align:center;font-size:13px;font-weight:900;color:var(--soft);line-height:1.3}
+  .talk .who img{display:block;width:64px;height:64px;border-radius:50%;border:3px solid #fff;box-shadow:0 4px 12px rgba(31,45,51,.18);margin-bottom:4px}
+  .talk .bb{position:relative;flex:1;background:#fff;border:2px solid var(--teal);border-radius:18px;padding:11px 14px;font-size:18px;font-weight:900;line-height:1.55;box-shadow:0 5px 14px rgba(14,124,134,.09)}
+  .talk .bb::before{content:"";position:absolute;top:22px;left:-9px;width:14px;height:14px;background:#fff;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(45deg)}
+  .talk.r .bb::before{left:auto;right:-9px;border:0;border-right:2px solid var(--teal);border-top:2px solid var(--teal)}
+  .talk.b .bb{border-color:var(--coral)} .talk.b .bb::before{border-color:var(--coral)}
+  .talk.c .bb{border-color:var(--gold-d)} .talk.c .bb::before{border-color:var(--gold-d)}
+  .talk .bb em{font-style:normal;background:linear-gradient(transparent 62%,#f6dfa6 62%)}
+  .ans{display:flex;gap:12px;align-items:center;margin-top:20px;background:var(--gold-l);border-radius:20px;padding:14px 16px}
+  .ans img{flex:0 0 64px;width:64px;height:auto}
+  .ans p{margin:0;font-size:18.5px;font-weight:900;line-height:1.6}
+  .ans p small{display:block;font-size:15.5px;font-weight:700;color:var(--soft)}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  .three div{border-radius:16px;padding:10px 4px;text-align:center;font-weight:900;font-size:16.5px;line-height:1.4;color:#fff;background:var(--teal)}
+  .three div:nth-child(2){background:var(--coral)} .three div:nth-child(3){background:var(--gold-d)}
+  .three small{display:block;font-size:13.5px;font-weight:700;opacity:.95}
+
+  /* 進み方 */
+  .flow{margin:16px 0 0;padding:0;list-style:none;position:relative}
+  .flow::before{content:"";position:absolute;left:25px;top:20px;bottom:30px;width:4px;border-radius:4px;background:repeating-linear-gradient(180deg,var(--gold) 0 8px,transparent 8px 15px)}
+  .flow li{position:relative;display:flex;gap:14px;align-items:flex-start;padding:8px 0}
+  .flow .n{flex:0 0 54px;height:54px;border-radius:50%;background:var(--teal);color:#fff;font-size:24px;font-weight:900;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 5px var(--paper)}
+  .flow li:nth-child(2) .n{background:var(--coral)} .flow li:nth-child(3) .n{background:var(--gold-d)}
+  .flow .tx{flex:1;background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:10px 14px 12px}
+  .flow b{display:block;font-size:19.5px;font-weight:900;line-height:1.5}
+  .flow span{display:block;font-size:16px;color:var(--soft);font-weight:700;line-height:1.65;margin-top:2px}
+
+  /* 地図 */
+  .gift{margin-top:22px;border:3px solid var(--gold);border-radius:24px;background:linear-gradient(180deg,#fff9ea,#fff);padding:16px 14px 16px;position:relative;box-shadow:0 10px 26px rgba(217,164,65,.2)}
+  .gift .rb{position:absolute;top:-16px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--gold-d);color:#fff;font-weight:900;font-size:15.5px;border-radius:999px;padding:2px 18px;box-shadow:0 4px 10px rgba(154,109,23,.3)}
+  .gift h3{margin:10px 0 0;text-align:center;font-size:24px;font-weight:900;line-height:1.45;color:var(--teal-d)}
+  .gift .in{display:flex;gap:14px;align-items:center;margin-top:14px}
+  .phone{flex:0 0 172px;height:340px;border:7px solid #1f2d33;border-radius:28px;overflow:hidden;background:#eef6f5;box-shadow:0 12px 24px rgba(31,45,51,.25);transform:rotate(-3deg)}
+  .phone img{display:block;width:100%;height:auto;animation:roll 18s ease-in-out infinite alternate}
+  @keyframes roll{0%,8%{transform:translateY(0)}92%,100%{transform:translateY(calc(-100% + 326px))}}
+  @media (prefers-reduced-motion:reduce){.phone img{animation:none}}
+  .gift ul{flex:1;margin:0;padding:0;list-style:none;min-width:0}
+  .gift li{display:flex;align-items:center;gap:8px;font-size:16.5px;font-weight:900;line-height:1.4;padding:7px 0;border-bottom:1px dashed var(--line)}
+  .gift li:last-child{border-bottom:0}
+  .gift li i{flex:0 0 12px;height:12px;border-radius:50%;background:var(--teal)}
+  .gift li:nth-child(2) i{background:#5b8fb9} .gift li:nth-child(3) i{background:var(--teal-d)} .gift li:nth-child(4) i{background:var(--coral)} .gift li:nth-child(5) i{background:var(--gold)}
+  .gift .cap{margin:12px 0 0;text-align:center;font-size:14.5px;color:var(--soft);font-weight:700;line-height:1.6}
+  .gift .say{margin:10px 0 0;text-align:center;font-size:17px;font-weight:900;line-height:1.65}
+
+  /* 講師 */
+  .me{margin-top:16px;background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:16px;box-shadow:0 6px 18px rgba(14,124,134,.07)}
+  .me .hd{display:flex;gap:14px;align-items:center}
+  .me .hd img{flex:0 0 88px;width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid var(--gold)}
+  .me .hd b{display:block;font-size:20px;font-weight:900;line-height:1.45}
+  .me .hd span{display:block;font-size:14.5px;color:var(--soft);font-weight:700;line-height:1.5}
+  .stat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+  .stat div{background:var(--teal-l);border-radius:14px;padding:8px 2px;text-align:center;font-size:13.5px;font-weight:900;color:var(--teal-d);line-height:1.35}
+  .stat b{display:block;font-size:25px;line-height:1.2;color:var(--teal)}
+  .stat b small{font-size:14.5px}
+  .me p{margin:12px 0 0;font-size:17px;line-height:1.8;font-weight:700}
+
+  /* 予約 */
+  .card{background:#fff;border:2.5px solid var(--teal);border-radius:22px;padding:0 14px 20px;box-shadow:0 10px 26px rgba(14,124,134,.12);overflow:hidden}
+  .card .ch{margin:0 -14px;background:var(--teal);color:#fff;padding:12px 16px 13px}
+  .card .ch h2{margin:0;font-size:24px;font-weight:900;line-height:1.4;color:#fff}
+  .card .ch p{margin:2px 0 0;font-size:15.5px;font-weight:700;line-height:1.6;opacity:.96}
+  .step{display:none}
+  .step.show{display:block}
+  .pre{display:none;gap:10px;align-items:center;margin-top:14px;background:var(--gold-l);border:1.5px solid var(--gold);border-radius:16px;padding:10px 12px;font-size:16px;font-weight:900;line-height:1.55}
+  .pre.show{display:flex}
+  .pre img{flex:0 0 46px;width:46px;height:auto}
+  .q{margin:18px 0 0;font-size:19px;font-weight:900;line-height:1.5;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .q .num{flex:0 0 30px;height:30px;border-radius:50%;background:var(--gold-d);color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center}
+  .req,.opt-tag{font-size:13.5px;font-weight:900;border-radius:6px;padding:0 7px;line-height:1.7}
+  .req{background:#fdecea;color:var(--err)}
+  .opt-tag{background:#eef0f3;color:var(--soft)}
+  .qh{margin:2px 0 0;font-size:15.5px;color:var(--soft);font-weight:700;line-height:1.65}
+  .gl{margin:12px 0 0;font-size:15px;font-weight:900;color:#fff;background:var(--teal);display:inline-block;border-radius:8px 8px 0 0;padding:0 12px;line-height:1.9}
+  .gl.b{background:var(--coral)} .gl.c{background:var(--gold-d)} .gl.d{background:#7b8a90}
+  .pk{display:grid;grid-template-columns:1fr 1fr;gap:7px;border-top:2.5px solid var(--teal);padding-top:8px}
+  .pk.b{border-color:var(--coral)} .pk.c{border-color:var(--gold-d)} .pk.d{border-color:#7b8a90}
+  .opt{position:relative;display:block}
+  .opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer;width:100%;height:100%}
+  .opt span{display:flex;align-items:center;justify-content:center;min-height:58px;border:2px solid #cfd6d8;border-radius:14px;background:#fff;font-weight:900;font-size:16px;color:var(--ink);text-align:center;line-height:1.35;padding:6px 8px;transition:transform .12s,background .15s,border-color .15s}
+  .opt input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+  .opt input:checked+span{border-color:var(--teal);background:var(--teal);color:#fff}
+  .pk .opt span{justify-content:flex-start;text-align:left;gap:6px;font-size:15.5px;padding:6px 8px 6px 6px}
+  .pk .opt span::before{content:"☆";flex:0 0 26px;font-size:24px;line-height:1;color:#c9c2b0;text-align:center}
+  .pk .opt input:checked+span{border-color:var(--gold);background:var(--gold-l);color:var(--ink);animation:pop .28s ease}
+  .pk .opt input:checked+span::before{content:"★";color:var(--gold)}
+  @keyframes pop{0%{transform:scale(.94)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+  .sum{display:flex;gap:10px;align-items:center;margin-top:12px;background:var(--teal-l);border-radius:16px;padding:10px 12px;font-size:16.5px;font-weight:900;line-height:1.55;color:var(--teal-d)}
+  .sum img{flex:0 0 46px;width:46px;height:auto}
+  .sum b{font-size:22px;color:var(--gold-d);margin:0 2px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+  .one{margin-top:8px}
+  .one .opt span{min-height:50px}
+  .field{margin-top:16px}
+  .field .lb{display:flex;align-items:center;gap:8px;font-weight:900;color:var(--teal-d);font-size:17px}
+  .field .note{font-size:14.5px;color:var(--soft);margin:2px 0 0;line-height:1.6;font-weight:700}
+  input[type=text],input[type=tel],input[type=email],textarea{width:100%;margin-top:6px;font-size:18px;font-weight:700;color:var(--ink);background:#fff;border:2px solid #cfd6d8;border-radius:14px;padding:12px 14px;outline:none;min-height:54px}
+  textarea{min-height:104px;resize:vertical;line-height:1.7}
+  input:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(217,164,65,.35)}
+  .field.bad input,.field.bad textarea{border-color:var(--err);background:#fffafa}
+  .err{display:none;color:var(--err);font-size:14.5px;font-weight:900;margin-top:4px}
+  .field.bad .err,.block.bad .err{display:block}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .agree{display:flex;gap:12px;align-items:flex-start;margin-top:20px;background:#f4f7f7;border-radius:16px;padding:14px}
+  .agree input{width:26px;height:26px;flex:0 0 auto;margin-top:2px;accent-color:var(--teal)}
+  .agree p{margin:0;font-size:15px;line-height:1.7;color:var(--soft);font-weight:700}
+  .agree b{display:block;color:var(--teal-d);font-size:16.5px;font-weight:900}
+  .block.bad .agree{outline:2px solid var(--err)}
+  .alert{display:none;margin-top:16px;background:#fdecea;color:var(--err);border-radius:12px;padding:12px 14px;font-weight:900;font-size:15.5px;line-height:1.7}
+  .alert.show{display:block}
+
+  /* 完了 */
+  .done{position:relative;text-align:center;padding-top:6px}
+  .done .ph{margin:0 -14px;position:relative}
+  .done .ph img{display:block;width:100%;height:auto;aspect-ratio:960/700;object-fit:cover;object-position:center 60%}
+  .done h2{margin:16px 0 0;font-size:27px;font-weight:900;line-height:1.45;color:var(--teal-d)}
+  .done .help{margin:6px 0 0;font-size:16.5px;color:var(--soft);font-weight:700;line-height:1.7}
+  .done ol{list-style:none;padding:0;margin:16px 0 0;text-align:left;counter-reset:n}
+  .done ol li{counter-increment:n;position:relative;border:1.5px solid var(--line);border-radius:16px;padding:11px 14px 12px 58px;margin-top:8px;background:#fff;font-size:17px;font-weight:900;line-height:1.6}
+  .done ol li::before{content:counter(n);position:absolute;left:12px;top:12px;width:34px;height:34px;border-radius:50%;background:var(--gold-d);color:#fff;font-size:18px;display:flex;align-items:center;justify-content:center}
+  .done ol li small{display:block;font-size:15px;font-weight:700;color:var(--soft)}
+  .done .mailnote{margin:14px 0 0;font-size:15px;color:var(--soft);font-weight:700;line-height:1.7}
+  .lnk{display:flex;width:100%;align-items:center;justify-content:center;min-height:62px;border-radius:999px;background:var(--teal);color:#fff;font-size:19px;font-weight:900;text-decoration:none;box-shadow:0 8px 18px rgba(14,124,134,.22);margin-top:16px;line-height:1.35;padding:8px 18px;flex-direction:column}
+  .lnk small{font-size:14.5px;font-weight:700;opacity:.95}
+  .cf{position:absolute;top:-10px;width:10px;height:16px;border-radius:3px;opacity:0;animation:fall 2.6s ease-in forwards;z-index:3;pointer-events:none}
+  @keyframes fall{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:0;transform:translateY(420px) rotate(540deg)}}
+  @media (prefers-reduced-motion:reduce){.cf{display:none}.pk .opt input:checked+span{animation:none}}
+
+  .foot{font-size:14.5px;color:var(--soft);text-align:center;line-height:1.8;padding:28px 0 150px;font-weight:700}
+
+  /* 下の固定ボタン */
+  .bar{position:fixed;left:0;right:0;bottom:0;background:rgba(255,253,248,.97);box-shadow:0 -4px 18px rgba(0,0,0,.09);padding:10px 16px calc(10px + env(safe-area-inset-bottom));z-index:30}
+  .bar .in{max-width:560px;margin:0 auto}
+  .btn{display:flex;width:100%;align-items:center;justify-content:center;gap:8px;min-height:60px;background:var(--green);color:#fff;border:0;border-radius:999px;font-size:20px;font-weight:900;letter-spacing:.03em;cursor:pointer;box-shadow:0 8px 20px rgba(6,199,85,.32);transition:background .15s}
+  .btn:hover{background:var(--green2)}
+  .btn:active{transform:scale(.98)}
+  .btn:disabled{opacity:.6;cursor:wait}
+  .btn:focus-visible{outline:3px solid var(--teal-d);outline-offset:3px}
+  .bar .memo{max-width:560px;margin:5px auto 0;text-align:center;font-size:13.5px;color:var(--soft);font-weight:700;line-height:1.5}
+  .hide{display:none!important}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap"><div class="brand">社長のお金の勉強会｜個別相談</div><div class="cnt" id="cnt"></div></div>
+</header>
+
+<main class="wrap">
+  <noscript><p style="margin-top:20px;background:#fff;border:1.5px solid #e6dfcf;border-radius:16px;padding:14px">このページは JavaScript を使っています。<br>お手数ですが、勉強会の受付でお声がけください。</p></noscript>
+
+  <div id="intro">
+    <div class="hero">
+      <img src="img/hero.jpg" alt="" width="1200" height="800">
+      <div class="bdg">個別相談<b>60</b>分</div>
+    </div>
+    <p class="eb">勉強会のつづきは、御社の場合で</p>
+    <h1><span class="st">★</span>をつけた所が、<br>御社だけの<em>地図</em>になる。</h1>
+    <p class="lead">「うちの場合、何から？」を、<br>60分で一緒に決めます。<br>お話のあと、<b>社長のお金の地図</b>を<br>1枚にして、お渡しします。</p>
+    <div class="facts">
+      <div><i>⏱</i>60分</div>
+      <div><i>🏢</i>対面か<br>オンライン</div>
+      <div><i>📝</i>持ち物は<br>作戦シートだけ</div>
+    </div>
+
+    <section class="sec rv">
+      <span class="kick c">たとえば</span>
+      <h2>あの<em>4人の社長</em>なら、<br>こう聞きます。</h2>
+      <p class="sub">勉強会に出てきた4人の、つづきです。</p>
+      <div class="talk rv"><div class="who"><img src="img/a.jpg" alt="" width="64" height="64" loading="lazy">工務店<br>61歳</div><div class="bb">自分のお金は「そのうち」のまま。<br><em>何から決めればいい？</em></div></div>
+      <div class="talk r b rv"><div class="who"><img src="img/b.jpg" alt="" width="64" height="64" loading="lazy">飲食店<br>48歳</div><div class="bb">自分が倒れたら、店は誰が回す？<br><em>いまの備えで足りる？</em></div></div>
+      <div class="talk c rv"><div class="who"><img src="img/c.jpg" alt="" width="64" height="64" loading="lazy">商店2代目<br>56歳</div><div class="bb">会社には貯めてある。<br><em>自分の退職金は、どう作る？</em></div></div>
+      <div class="talk r rv"><div class="who"><img src="img/d.jpg" alt="" width="64" height="64" loading="lazy">Webの会社<br>42歳</div><div class="bb">お金はある。<br><em>どこに、どう置けばいい？</em></div></div>
+      <div class="ans rv"><img src="img/mascot_point.webp" alt="" width="64" height="76" loading="lazy"><p>答えは、会社ごとに違います。<small>だから60分、御社の場合で考えます。</small></p></div>
+      <div class="three rv">
+        <div>お金<small>運用・退職金<br>相続・土地</small></div>
+        <div>売上<small>新しいお客さん<br>値決め・発信</small></div>
+        <div>しくみ<small>AI・事務<br>人を育てる</small></div>
+      </div>
+      <p class="sub" style="text-align:center">どれも、まとめて聞けます。</p>
+    </section>
+
+    <section class="sec rv">
+      <span class="kick">当日</span>
+      <h2>60分は、<em>こう進みます。</em></h2>
+      <ol class="flow">
+        <li class="rv"><div class="n">1</div><div class="tx"><b>ご家族と会社のことを、<br>うかがいます</b><span>作戦シートを見ながら。<br>後継ぎや、ご家族のことまで。</span></div></li>
+        <li class="rv"><div class="n">2</div><div class="tx"><b>お金を、1枚に並べます</b><span>会社・社長個人・ご家族。<br>足りているもの、足りないもの。</span></div></li>
+        <li class="rv"><div class="n">3</div><div class="tx"><b>やる順番を、決めます</b><span>いつまでに、何を。<br>その場で、1つ決まります。</span></div></li>
+      </ol>
+      <div class="gift rv">
+        <div class="rb">🎁 お話のあと、お渡しします</div>
+        <h3>社長のお金の地図</h3>
+        <div class="in">
+          <div class="phone"><img src="img/chizu.webp" alt="社長のお金の地図の見本" width="520" height="2056" loading="lazy"></div>
+          <ul>
+            <li><i></i>ゴール</li>
+            <li><i></i>いまの現在地</li>
+            <li><i></i>守る</li>
+            <li><i></i>攻める・増やす</li>
+            <li><i></i>やる順番</li>
+          </ul>
+        </div>
+        <p class="say">御社の数字で、<br>お一人ずつ作ります。</p>
+        <p class="cap">画面は見本です。お名前・数字は例です。</p>
+      </div>
+    </section>
+
+    <section class="sec rv">
+      <span class="kick g">お話しする人</span>
+      <h2>お話をうかがうのは、<br>講師の<em>森川</em>です。</h2>
+      <div class="me">
+        <div class="hd"><img src="img/morikawa.jpg" alt="" width="88" height="88" loading="lazy"><div><b>森川 満章</b><span>fulfull株式会社 代表取締役<br>社長のお金と経営の相談役</span></div></div>
+        <div class="stat">
+          <div><b>2,000<small>件</small></b>お金と経営<br>の相談</div>
+          <div><b>200<small>回</small></b>登壇</div>
+          <div><b>25<small>社</small></b>企業研修</div>
+        </div>
+        <p>税金のことは、税理士さんに。<br>社長とご家族に何が足りないかは、<br>ご家族の背景からうかがって、<br>一緒に並べていきます。</p>
+      </div>
+    </section>
+  </div>
+
+  <form id="f" novalidate>
+    <section class="sec step show" data-step="1" id="yoyaku" aria-labelledby="s1">
+      <div class="card">
+        <div class="ch"><h2 id="s1">ご予約は、1分で終わります</h2><p>日程は、あとから担当の森川がご相談します。</p></div>
+
+        <div class="pre" id="pre"><img src="img/mascot_invite.webp" alt="" width="46" height="55"><span>スマホ版の作戦シートの★を、<br>入れておきました。</span></div>
+
+        <div class="block" data-k="num">
+          <p class="q"><span class="num">1</span>★をつけた所を、タップ <span class="opt-tag">いくつでも</span></p>
+          <p class="qh">作戦シートと同じ並びです。<br>なくても大丈夫です。当日、一緒に見つけます。</p>
+          <div id="picks"></div>
+          <div class="sum" id="sum"><img src="img/mascot_point.webp" alt="" width="46" height="55"><span id="sumT">★は、当日でも足せます。</span></div>
+        </div>
+
+        <div class="field block" data-k="how">
+          <p class="q" style="margin-top:22px"><span class="num">2</span>ご希望の方法 <span class="req">必須</span></p>
+          <div class="two">
+            <label class="opt"><input type="radio" name="how" value="対面（足柄上商工会）"><span>🏢 対面<br>（商工会で）</span></label>
+            <label class="opt"><input type="radio" name="how" value="オンライン（Zoom）"><span>💻 オンライン<br>（Zoom）</span></label>
+          </div>
+          <div class="one"><label class="opt"><input type="radio" name="how" value="どちらでもよい"><span>どちらでもよい</span></label></div>
+          <div class="err">ご希望の方法を選んでください</div>
+        </div>
+
+        <div class="field block" data-k="when">
+          <p class="q" style="margin-top:22px"><span class="num">3</span>ご都合のよい時間帯 <span class="opt-tag">いくつでも</span></p>
+          <div class="two">
+            <label class="opt"><input type="checkbox" name="when" value="平日の午前"><span>平日の午前</span></label>
+            <label class="opt"><input type="checkbox" name="when" value="平日の午後"><span>平日の午後</span></label>
+            <label class="opt"><input type="checkbox" name="when" value="平日の夕方以降"><span>平日の<br>夕方以降</span></label>
+            <label class="opt"><input type="checkbox" name="when" value="土曜日"><span>土曜日</span></label>
+          </div>
+        </div>
+
+        <p class="q" style="margin-top:22px"><span class="num">4</span>ご連絡先</p>
+        <div class="field" data-k="name"><label class="lb" for="name">お名前 <span class="req">必須</span></label><input type="text" id="name" name="name" autocomplete="name" placeholder="例：山田 太郎"><div class="err">お名前を入力してください</div></div>
+        <div class="field" data-k="biz"><label class="lb" for="biz">事業所名 <span class="req">必須</span></label><input type="text" id="biz" name="biz" autocomplete="organization" placeholder="例：〇〇工務店"><div class="err">事業所名を入力してください</div></div>
+        <div class="field" data-k="tel"><label class="lb" for="tel">電話番号 <span class="req">必須</span></label><input type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="例：090-1234-5678"><div class="err">電話番号を入力してください</div></div>
+        <div class="field" data-k="mail"><label class="lb" for="mail">メールアドレス <span class="req">必須</span></label><p class="note">日程のご相談と、受付のお知らせをお送りします。</p><input type="email" id="mail" name="mail" autocomplete="email" inputmode="email" placeholder="例：yamada@example.com"><div class="err">メールアドレスを正しく入力してください</div></div>
+        <div class="field" data-k="note"><label class="lb" for="note">ひとこと <span class="opt-tag">任意</span></label><p class="note">気になっていることがあれば、どうぞ。</p><textarea id="note" name="note" placeholder="例：共済のことを、うちの場合で聞きたい"></textarea></div>
+        <div class="hp" aria-hidden="true"><label>この欄は空のままにしてください<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <div class="block" id="agreeBlock">
+          <label class="agree"><input type="checkbox" id="agree"><p><b>個人情報の取り扱いに<br>同意します</b>ご記入いただいた個人情報は、個別相談の日程調整とご連絡のためにのみ使用します。<br>ご本人の同意なく、それ以外の目的で使用・第三者へ提供することはありません。</p></label>
+          <div class="err" style="margin-top:6px">同意にチェックを入れてください</div>
+        </div>
+        <div class="alert" id="a1"></div>
+      </div>
+    </section>
+
+    <section class="sec step" data-step="2" aria-labelledby="s2" tabindex="-1">
+      <div class="card done" id="doneCard">
+        <div class="ph"><img src="img/future.jpg" alt="" width="960" height="966"></div>
+        <h2 id="s2">ご予約、<br>ありがとうございます 🎉</h2>
+        <p class="help">受け付けました。<br>確認のメールをお送りしました。</p>
+        <ol>
+          <li>担当の森川から、ご連絡します<small>日程を、ご相談させてください。</small></li>
+          <li>当日は、作戦シートだけ<small>★をつけた所から、一緒に考えます。</small></li>
+          <li>お話のあと、地図をお渡しします<small>御社だけの「社長のお金の地図」です。</small></li>
+        </ol>
+        <a class="lnk" href="../apply/?ref=soudan">第2回・第3回に申し込む<small>12/8（火）・12/11（金）15:00〜</small></a>
+        <p class="mailnote">メールが届かないときは、<br>迷惑メールのフォルダもご覧ください。</p>
+      </div>
+    </section>
+  </form>
+
+  <p class="foot">社長のお金の勉強会<br>共催：足柄上商工会・<br><span class="nb">東京海上日動火災保険株式会社</span><br>運営：fulfull株式会社</p>
+</main>
+
+<div class="bar" id="bar">
+  <div class="in"><button type="button" class="btn" id="next">予約に進む</button></div>
+  <p class="memo" id="memo">入力は約1分。日程は、あとからご相談します</p>
+</div>
+
+<script>
+(function(){
+  var API='https://script.google.com/macros/s/AKfycbyopj90DSc9xSbdMT_5hHhXLLMHxBpeuSuPUc2cW9EgDUEQ6GVU55wOzbSxcvQZq5f9OQ/exec';
+  var G=[
+    {k:'a',t:'守る',items:['働けなくなったときの備え','会社の保障の見直し','自分の退職金づくり','家族に伝えておくこと']},
+    {k:'b',t:'攻める',items:['新しいお客さんを増やす','値決め・新しい商品','自分の資産を増やす','社員への投資']},
+    {k:'c',t:'新しくやる',items:['AIを仕事に入れる','SNS・Webで発信する','事務・経理を楽にする','土地・建物を活かす']},
+    {k:'d',t:'ほかにも',items:['相続・事業の引き継ぎ','そのほか']}
+  ];
+  var f=document.getElementById('f'), next=document.getElementById('next'), memo=document.getElementById('memo'), sending=false, inForm=false;
+  var ref=(new URLSearchParams(location.search).get('ref')||'').slice(0,20);
+
+  /* スマホ版の作戦シートでつけた★と◎を読む */
+  var saved={m:{},s:{}}, top='';
+  try{var o=JSON.parse(localStorage.getItem('ashi_sakusen_1')||'null'); if(o&&o.m){saved.m=o.m||{}; saved.s=o.s||{};}}catch(e){}
+
+  var picks=document.getElementById('picks'), pre=0;
+  G.forEach(function(g){
+    var lb=document.createElement('div'); lb.className='gl '+g.k; lb.textContent=g.t; picks.appendChild(lb);
+    var box=document.createElement('div'); box.className='pk '+g.k;
+    g.items.forEach(function(nm,i){
+      var id=g.k+i, l=document.createElement('label'); l.className='opt';
+      var inp=document.createElement('input'); inp.type='checkbox'; inp.name='num'; inp.value=nm;
+      if(g.k!=='d'&&saved.s[id]){inp.checked=true; pre++;}
+      if(g.k!=='d'&&saved.m[id]===2) top=nm;
+      var sp=document.createElement('span'); sp.textContent=nm;
+      l.appendChild(inp); l.appendChild(sp); box.appendChild(l);
+    });
+    picks.appendChild(box);
+  });
+  if(pre) document.getElementById('pre').classList.add('show');
+
+  function v(id){var e=document.getElementById(id); return e?(e.value||'').trim():'';}
+  function many(n){return [].map.call(f.querySelectorAll('input[name="'+n+'"]:checked'),function(i){return i.value;}).join('、');}
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function count(){
+    var n=f.querySelectorAll('input[name="num"]:checked').length, t=document.getElementById('sumT');
+    if(n) t.innerHTML='★ <b>'+n+'</b>つ。<br>ここから、一緒に考えます。';
+    else t.textContent='★は、当日でも足せます。';
+    document.getElementById('cnt').textContent=n?('★ '+n+'つ'):'';
+  }
+  count();
+
+  f.addEventListener('input',function(e){var fl=e.target.closest('.field'); if(fl) fl.classList.remove('bad');});
+  f.addEventListener('change',function(e){
+    var fl=e.target.closest('.field'); if(fl) fl.classList.remove('bad');
+    if(e.target.id==='agree') document.getElementById('agreeBlock').classList.remove('bad');
+    if(e.target.name==='num') count();
+  });
+
+  /* 下のボタン：読んでいる間は「予約に進む」、入力に入ったら「この内容で予約する」 */
+  var form1=document.getElementById('yoyaku');
+  function mode(){
+    var now=form1.getBoundingClientRect().top < window.innerHeight*0.62;
+    if(now===inForm||sending) return;
+    inForm=now;
+    next.textContent=inForm?'この内容で予約する':'予約に進む';
+    memo.textContent=inForm?'入力内容は、送信するまで保存されません':'入力は約1分。日程は、あとからご相談します';
+  }
+  window.addEventListener('scroll',mode,{passive:true}); window.addEventListener('resize',mode); mode();
+
+  function check(){
+    var first=null;
+    var how=many('how'); var hb=f.querySelector('.field[data-k="how"]'); hb.classList.toggle('bad',!how); if(!how) first=hb;
+    ['name','biz','tel','mail'].forEach(function(k){
+      var x=v(k), bad=!x;
+      if(k==='mail'&&x&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x)) bad=true;
+      if(k==='tel'&&x&&x.replace(/[^0-9]/g,'').length<9) bad=true;
+      var fl=f.querySelector('.field[data-k="'+k+'"]'); fl.classList.toggle('bad',bad); if(bad&&!first) first=fl;
+    });
+    if(!first&&!document.getElementById('agree').checked){first=document.getElementById('agreeBlock'); first.classList.add('bad');}
+    if(first){first.scrollIntoView({behavior:'smooth',block:'center'}); return false;}
+    return true;
+  }
+  function confetti(){
+    var c=document.getElementById('doneCard'), col=['#0E7C86','#D9A441','#C4552B','#06C755','#f6dfa6'];
+    for(var i=0;i<26;i++){var s=document.createElement('i'); s.className='cf'; s.style.left=(4+Math.random()*92)+'%'; s.style.background=col[i%col.length]; s.style.animationDelay=(Math.random()*0.9)+'s'; c.appendChild(s);}
+  }
+  next.addEventListener('click',function(){
+    if(sending) return;
+    if(!inForm){ form1.scrollIntoView({behavior:'smooth',block:'start'}); return; }
+    if(!check()) return;
+    var num=many('num')||'指定なし'; if(top) num='◎'+top+'／★'+num;
+    var data={type:'soudan',ref:ref,name:v('name'),biz:v('biz'),tel:v('tel'),mail:v('mail'),how:many('how'),when:many('when')||'指定なし',num:num,note:v('note'),website:(f.elements.website.value||'')};
+    sending=true; next.disabled=true; next.textContent='送信しています…';
+    fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
+      .then(function(r){return r.json();})
+      .then(function(j){ if(j&&j.ok){ document.getElementById('intro').classList.add('hide'); document.querySelector('[data-step="1"]').classList.remove('show'); document.querySelector('[data-step="2"]').classList.add('show'); document.getElementById('bar').classList.add('hide'); document.getElementById('cnt').textContent=''; window.scrollTo(0,0); confetti(); } else fail(j&&j.error); })
+      .catch(function(){ fail(); });
+  });
+  function fail(msg){
+    sending=false; next.disabled=false; next.textContent='この内容で予約する';
+    var a=document.getElementById('a1'); a.innerHTML=(msg?esc(msg):'送信できませんでした。<br>通信の状態をご確認のうえ、もう一度お試しください。'); a.classList.add('show'); a.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+
+  /* 読み進めると、ふわっと出る */
+  var rv=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    rv.forEach(function(el){io.observe(el);});
+  } else rv.forEach(function(el){el.classList.add('in');});
+})();
+</script>
+</body>
+</html>
