@@ -340,9 +340,9 @@
         <h2 id="s2">ご予約、<br>ありがとうございます 🎉</h2>
         <p class="help">受け付けました。<br>確認のメールをお送りしました。</p>
         <ol>
-          <li>担当の森川から、ご連絡します<small>日程を、ご相談させてください。</small></li>
-          <li>当日は、作戦シートだけ<small>★をつけた所から、一緒に考えます。</small></li>
-          <li>お話のあと、地図をお渡しします<small>御社だけの「社長のお金の地図」です。</small></li>
+          <li>森川から、ご連絡します<small>日程を、ご相談させてください。</small></li>
+          <li>当日は、作戦シートだけ<small>★の所から、一緒に考えます。</small></li>
+          <li>お話のあと、地図が届きます<small>御社だけの、お金の地図です。</small></li>
         </ol>
         <a class="lnk" href="../apply/?ref=soudan">第2回・第3回に申し込む<small>12/8（火）・12/11（金）15:00〜</small></a>
         <p class="mailnote">メールが届かないときは、<br>迷惑メールのフォルダもご覧ください。</p>
@@ -453,7 +453,7 @@
     var a=document.getElementById('a1'); a.innerHTML=(msg?esc(msg):'送信できませんでした。<br>通信の状態をご確認のうえ、もう一度お試しください。'); a.classList.add('show'); a.scrollIntoView({behavior:'smooth',block:'center'});
   }
 
-  /* 読み進めると、ふわっと出る（スクロールの位置で出す。動かない端末でも、2.5秒後には全部出す） */
+  /* 読み進めると、ふわっと出る（スクロールの位置で出す。画面が裏にあるときは、最初から全部出す） */
   var rv=[].slice.call(document.querySelectorAll('.rv'));
   function reveal(all){
     rv=rv.filter(function(el){
