@@ -249,7 +249,7 @@
       <ol class="flow">
         <li class="rv"><div class="n">1</div><div class="tx"><b>ご家族と会社のことを、<br>うかがいます</b><span>作戦シートを見ながら。<br>後継ぎや、これからの暮らしまで。</span></div></li>
         <li class="rv"><div class="n">2</div><div class="tx"><b>お金を、1枚に並べます</b><span>会社・社長個人・ご家族。<br>足りているもの、足りないもの。</span></div></li>
-        <li class="rv"><div class="n">3</div><div class="tx"><b>やる順番を、決めます</b><span>いつまでに、何を。<br>その場で、まず1つ決めます。</span></div></li>
+        <li class="rv"><div class="n">3</div><div class="tx"><b>やる順番を、決めます</b><span>いつまでに、何を。<br>その先は、社長のペースで。</span></div></li>
       </ol>
       <div class="gift rv">
         <div class="rb">🎁 お話のあと、お渡しします</div>
@@ -290,7 +290,7 @@
       <div class="card">
         <div class="ch"><h2 id="s1">ご予約は、2分ほどで終わります</h2><p>日程は、あとからご相談します。</p></div>
 
-        <div class="pre" id="pre"><img src="img/mascot_invite.webp" alt="" width="46" height="55"><span>スマホ版の作戦シートの★を、<br>入れておきました。</span></div>
+        <div class="pre" id="pre"><img src="img/mascot_invite.webp" alt="" width="46" height="55"><span id="preT">スマホ版の作戦シートの★を、<br>入れておきました。</span></div>
 
         <div class="block" data-k="num">
           <p class="q"><span class="num">1</span>★をつけた所を、タップ <span class="opt-tag">任意・いくつでも</span></p>
@@ -389,7 +389,17 @@
     });
     picks.appendChild(box);
   });
-  if(pre) document.getElementById('pre').classList.add('show');
+  /* アンケートで入れた連絡先を引き継ぐ（この画面の中だけ。どこにも送らない） */
+  var pre2=false;
+  try{
+    var c=JSON.parse(sessionStorage.getItem('ashi_contact')||'null');
+    if(c){ ['name','biz','tel','mail'].forEach(function(k){ var e=document.getElementById(k); if(e&&c[k]&&!e.value){ e.value=String(c[k]).slice(0,120); pre2=true; } }); }
+  }catch(e){}
+  if(pre||pre2){
+    var pt=[]; if(pre) pt.push('作戦シートの★'); if(pre2) pt.push('アンケートのご連絡先');
+    document.getElementById('preT').innerHTML=pt.join('と、<br>')+'を、<br>入れておきました。';
+    document.getElementById('pre').classList.add('show');
+  }
 
   function v(id){var e=document.getElementById(id); return e?(e.value||'').trim():'';}
   function many(n){return [].map.call(f.querySelectorAll('input[name="'+n+'"]:checked'),function(i){return i.value;}).join('、');}

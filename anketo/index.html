@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>第1回のアンケート｜社長のお金の勉強会</title>
-<meta name="description" content="第1回、おつかれさまでした。1問ずつタップで、約1分のアンケートです。">
+<meta name="description" content="第1回へのご参加、ありがとうございました。1問ずつタップで、約1分のアンケートです。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="第1回のアンケート｜社長のお金の勉強会">
-<meta property="og:description" content="第1回、おつかれさまでした。1問ずつタップで、約1分のアンケートです。">
+<meta property="og:description" content="第1回へのご参加、ありがとうございました。1問ずつタップで、約1分のアンケートです。">
 <meta property="og:image" content="https://go.fulfull.jp/ashigarakami-seminar/img/ogp.jpg">
 <meta property="og:url" content="https://go.fulfull.jp/ashigarakami-seminar/anketo/">
 <meta name="twitter:card" content="summary_large_image">
@@ -156,7 +156,7 @@
   <section class="scr intro show" data-k="intro">
     <div class="hero">
       <img src="img/future.jpg" alt="" width="960" height="640">
-      <div class="ttl"><div class="eb">第1回 12月3日</div><h1>おつかれ<br>さまでした！<br><em>アンケート</em></h1></div>
+      <div class="ttl"><div class="eb">第1回 12月3日</div><h1>ありがとう<br>ございました<br><em>アンケート</em></h1></div>
     </div>
     <p>1問ずつ、タップするだけ。<br>約1分で終わります。</p>
     <div class="chips5"><span>「おっ」と思った話</span><span>次回までにやること</span><span>個別相談</span><span>第2回・第3回</span><span>森川に聞きたいこと</span></div>
@@ -247,7 +247,7 @@
       <label class="tile"><input type="checkbox" name="waku" value="ドル建ての話"><span><i>💵</i><b>ドル建ての話</b></span></label>
       <label class="tile"><input type="checkbox" name="waku" value="会社で入る保険の使い方"><span><i>🧰</i><b>会社で入る<br>保険の使い方</b></span></label>
     </div>
-    <div class="field"><label class="lb" for="wakuTx">ひとことで <span class="opt">任意</span></label><input type="text" id="wakuTx" placeholder="例：共済だけでは足りないと分かった" autocomplete="off"></div>
+    <div class="field"><label class="lb" for="wakuTx">ひとことで <span class="opt">任意</span></label><input type="text" id="wakuTx" placeholder="例：守る順番の話が、自分のことだった" autocomplete="off"></div>
     <button type="button" class="btn" data-next>次へ</button>
   </section>
 
@@ -281,7 +281,7 @@
   <!-- 完了 -->
   <section class="scr done" data-k="done" tabindex="-1">
     <div class="big">🎉</div>
-    <h2>ありがとうございました！<br><em>第2回で、<br>お会いしましょう</em></h2>
+    <h2>ありがとうございました<br><em>第2回も、<br>お待ちしています</em></h2>
     <span class="when">12月8日（火）15:00〜16:30</span>
     <div class="pic"><img src="img/future.jpg" alt="" width="960" height="640"></div>
     <div id="doneBody"></div>
@@ -393,13 +393,15 @@
     a.scrollIntoView({behavior:'smooth',block:'center'});
   }
   function finish(d){
+    /* 予約ページで、同じ連絡先をもう一度打たなくていいように（この画面の中だけに持つ） */
+    try{ if(d.name||d.tel||d.mail) sessionStorage.setItem('ashi_contact',JSON.stringify({name:d.name,biz:d.biz,tel:d.tel,mail:d.mail})); }catch(e){}
     var h='', ap=/会場|オンライン/.test(d.q4a+d.q4b);
     var msg=[];
-    if(d.q3==='予約したい') msg.push('個別相談は、下のボタンから<br>ご都合を入れておくと早く決まります。');
+    if(d.q3==='予約したい') msg.push('個別相談のご希望、<br>受け付けました。<br>森川から、日程のご連絡をします。');
     if(d.q3==='資料がほしい') msg.push('資料は、ご記入の連絡先へお送りします。');
-    msg.push('今日の作戦シートは、<br>次の2回目（12月8日）に<br>お持ちください。');
+    msg.push('今日の作戦シートは、<br>第2回（12月8日・火）に<br>お持ちください。');
     h+='<p class="msg">'+msg.join('<br><br>')+'</p><div class="acts">';
-    if(d.q3==='予約したい') h+='<a class="btn cv" href="../soudan/?ref=anketo"><span class="two">個別相談（60分）を予約する<small>入力は約1分</small></span></a>';
+    if(d.q3==='予約したい') h+='<a class="btn cv" href="../soudan/?ref=anketo"><span class="two">ご都合を、先に伝える<small>しなくても大丈夫です</small></span></a>';
     if(ap) h+='<a class="btn" href="../apply/?ref=anketo"><span class="two">第2回・第3回に申し込む<small>お申し込みがまだの方は、こちらから</small></span></a>';
     else h+='<a class="btn line" href="../apply/?ref=anketo"><span class="two">予定が決まったら、こちらから<small>第2回・第3回のお申し込み</small></span></a>';
     if(d.q3!=='予約したい') h+='<a class="btn line" href="../soudan/?ref=anketo">個別相談（60分）を見てみる</a>';
