@@ -76,6 +76,14 @@
   .btn .two small{font-size:14.5px;font-weight:700;opacity:.95}
   .shot{display:none;margin-top:10px;background:var(--teal-l);border-radius:14px;padding:12px 14px;font-size:15.5px;line-height:1.7;font-weight:700}
   .shot.show{display:block}
+  .card.send{border-color:var(--teal);border-width:2px}
+  .card.send .btn{margin-top:14px}
+  .card.send.ok{background:var(--teal-l)}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .serr{display:none;margin:10px 0 0;color:#b3261e;font-size:15.5px;font-weight:900;line-height:1.6}
+  .serr.show{display:block}
+  .ex.sm{font-size:14px}
+  .btn[disabled]{opacity:.6}
   .redo{display:block;margin:18px auto 0;background:none;border:0;color:var(--soft);font-size:15.5px;font-weight:700;text-decoration:underline;cursor:pointer;min-height:44px}
   .foot{margin:28px 0 40px;text-align:center;font-size:14.5px;color:var(--soft);line-height:1.7;font-weight:700}
 </style>
@@ -118,6 +126,21 @@
     <ul class="stars" id="stars"></ul>
     <p class="ex" id="starsNone">★をつけた所が、ここに並びます。</p>
     <p class="ex">★の所は、そのまま個別相談で聞けます。</p>
+  </div>
+
+  <div class="card send" id="sendCard">
+    <h3><i>✉</i>この作戦を、送る</h3>
+    <p class="ex" style="margin-top:0">送っておくと、次の回や個別相談で、<br>この続きから話せます。</p>
+    <label class="fld">お名前<input type="text" id="sName" autocomplete="name" enterkeyhint="next" placeholder="例：山田 太郎"></label>
+    <label class="fld">事業所名<input type="text" id="sBiz" autocomplete="organization" enterkeyhint="done" placeholder="例：〇〇工務店"></label>
+    <div class="hp" aria-hidden="true"><label>この欄は空のままにしてください<input type="text" id="sWeb" tabindex="-1" autocomplete="off"></label></div>
+    <p class="serr" id="sErr"></p>
+    <button type="button" class="btn" id="sendBtn">この作戦シートを送る</button>
+    <p class="ex sm">お名前と作戦の中身は、勉強会と個別相談の準備にだけ使います。</p>
+  </div>
+  <div class="card send ok" id="sentCard" hidden>
+    <h3><i>✓</i>受け取りました</h3>
+    <p class="ex" style="margin-top:0">ありがとうございます。<br>★の所は、個別相談でそのまま聞けます。</p>
   </div>
 
   <button type="button" class="btn line" id="shotBtn">📸 この画面を、写真で残す</button>
@@ -192,6 +215,39 @@
     st={m:{},s:{},step:'',day:''}; save(); stepI.value=''; dayI.value=''; draw(); window.scrollTo(0,0);
   });
   draw();
+
+  /* 送る：集計表に入り、運営にメールで届く */
+  var API='https://script.google.com/macros/s/AKfycbyopj90DSc9xSbdMT_5hHhXLLMHxBpeuSuPUc2cW9EgDUEQ6GVU55wOzbSxcvQZq5f9OQ/exec';
+  var sName=document.getElementById('sName'), sBiz=document.getElementById('sBiz'), sBtn=document.getElementById('sendBtn'), sErr=document.getElementById('sErr'), sending=false;
+  try{var c=JSON.parse(sessionStorage.getItem('ashi_contact')||'null'); if(c){ if(c.name) sName.value=c.name; if(c.biz) sBiz.value=c.biz; }}catch(e){}
+  function err(t){ sErr.innerHTML=t; sErr.classList.add('show'); }
+  function pickAll(){
+    var maru=[], top='', star=[];
+    G.forEach(function(g){ g.items.forEach(function(nm,i){ var id=g.k+i, v=st.m[id]||0; if(v) maru.push(nm); if(v===2) top=nm; if(st.s[id]) star.push(nm); }); });
+    return {maru:maru, top:top, star:star};
+  }
+  sBtn.addEventListener('click',function(){
+    if(sending) return;
+    sErr.classList.remove('show');
+    var nm=(sName.value||'').trim(), bz=(sBiz.value||'').trim(), a=pickAll();
+    if(!nm){ err('お名前を入力してください'); sName.focus(); return; }
+    if(!a.maru.length&&!a.star.length&&!(st.step||'').trim()){ err('しるしを1つつけてから、<br>送ってください'); return; }
+    var data={type:'sakusen',round:'第1回',name:nm,biz:bz,top:a.top,maru:a.maru.join('、'),star:a.star.join('、'),step:(st.step||'').trim(),day:(st.day||'').trim(),website:(document.getElementById('sWeb').value||'')};
+    sending=true; sBtn.disabled=true; sBtn.textContent='送信しています…';
+    fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
+      .then(function(r){return r.json();})
+      .then(function(j){
+        if(j&&j.ok){
+          try{ var old=JSON.parse(sessionStorage.getItem('ashi_contact')||'null')||{}; old.name=nm; old.biz=bz; sessionStorage.setItem('ashi_contact',JSON.stringify(old)); }catch(e){}
+          document.getElementById('sendCard').hidden=true; var ok=document.getElementById('sentCard'); ok.hidden=false; ok.scrollIntoView({block:'center'});
+        } else { fail(j&&j.error); }
+      })
+      .catch(function(){ fail(); });
+  });
+  function fail(msg){
+    sending=false; sBtn.disabled=false; sBtn.textContent='この作戦シートを送る';
+    err(msg?String(msg).replace(/[&<>]/g,''):'送信できませんでした。<br>通信の状態をご確認のうえ、<br>もう一度お試しください。');
+  }
 })();
 </script>
 </body>
