@@ -210,6 +210,7 @@
       <label class="tile"><input type="radio" name="q3" value="資料がほしい"><span><i>📄</i><span class="tx"><b>資料がほしい</b><small>まずは、読んでから</small></span></span></label>
       <label class="tile"><input type="radio" name="q3" value="今はいい"><span><i>🙂</i><span class="tx"><b>今はいい</b></span></span></label>
     </div>
+    <p class="use">個別相談は、オンライン（Zoom）です。<br>どうしても対面がよい方は、<br>メール（<a href="mailto:fulfull0605@gmail.com" style="color:inherit;font-weight:900">fulfull0605@gmail.com</a>）か、<br>LINEでご相談ください。</p>
   </section>
 
   <!-- Q4 -->
@@ -392,7 +393,7 @@
     try{ if(d.name||d.tel||d.mail) sessionStorage.setItem('ashi_contact',JSON.stringify({name:d.name,biz:d.biz,tel:d.tel,mail:d.mail})); }catch(e){}
     var h='', ap=/会場|オンライン/.test(d.q4b);
     var msg=[];
-    if(d.q3==='予約したい') msg.push('個別相談のご希望、<br>受け付けました。<br>森川から、日程のご連絡をします。');
+    if(d.q3==='予約したい') msg.push('個別相談のご希望、<br>受け付けました。<br>森川から、日程のご連絡をします。<br>方法は、オンライン（Zoom）です。');
     if(d.q3==='資料がほしい') msg.push('資料は、ご記入の連絡先へお送りします。');
     msg.push(d.q3==='予約したい'?'今日の紙は、<br>個別相談に<br>そのままお持ちください。':'今日の紙は、<br>12月11日（金）にも<br>お持ちください。');
     h+='<p class="msg">'+msg.join('<br><br>')+'</p><div class="acts">';
