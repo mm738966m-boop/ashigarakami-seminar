@@ -8,7 +8,7 @@
 <meta name="description" content="12月8日のご参加、ありがとうございました。1問ずつタップで、約1分のアンケートです。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="12/8のアンケート｜社長のお金の勉強会">
-<meta property="og:description" content="12月8日のご参加、ありがとうございました。1問ずつタップで、約1分のアンケートです。">
+<meta property="og:description" content="アンケートにご協力ください。1問ずつタップで、約1分で終わります。">
 <meta property="og:image" content="https://go.fulfull.jp/ashigarakami-seminar/img/ogp.jpg">
 <meta property="og:url" content="https://go.fulfull.jp/ashigarakami-seminar/anketo1208/">
 <meta name="twitter:card" content="summary_large_image">
@@ -159,9 +159,10 @@
   <section class="scr intro show" data-k="intro">
     <div class="hero">
       <img src="img/future.jpg" alt="" width="960" height="640">
-      <div class="ttl"><div class="eb">12月8日</div><h1>ありがとう<br>ございました<br><em>アンケート</em></h1></div>
+      <div class="ttl"><div class="eb">12月8日｜約1分</div><h1>アンケートに<br><em>ご協力<br>ください</em></h1></div>
     </div>
     <p>1問ずつ、タップするだけ。<br>約1分で終わります。</p>
+    <p class="use" style="margin:12px 0 0;font-size:16.5px">いただいた声は、<br>12月11日の話に活かします。</p>
     <div class="chips5"><span>「おっ」と思った話</span><span>12/11までにやること</span><span>個別相談</span><span>12/11のご予定</span><span>森川に聞きたいこと</span></div>
     <button type="button" class="btn" data-next>はじめる</button>
   </section>
@@ -210,7 +211,7 @@
       <label class="tile"><input type="radio" name="q3" value="資料がほしい"><span><i>📄</i><span class="tx"><b>資料がほしい</b><small>まずは、読んでから</small></span></span></label>
       <label class="tile"><input type="radio" name="q3" value="今はいい"><span><i>🙂</i><span class="tx"><b>今はいい</b></span></span></label>
     </div>
-    <p class="use">個別相談は、オンライン（Zoom）です。<br>どうしても対面がよい方は、<br>メール（<a href="mailto:fulfull0605@gmail.com" style="color:inherit;font-weight:900">fulfull0605@gmail.com</a>）か、<br>LINEでご相談ください。</p>
+    <p class="use">個別相談は、オンライン（Zoom）です。<br>どうしても対面がよい方は、<br>メール（<a href="mailto:fulfull0605@gmail.com" style="color:inherit;font-weight:900">fulfull0605@gmail.com</a>）か、<br><a href="https://line.me/ti/p/Wc1H4NzLdc" target="_blank" rel="noopener" style="color:inherit;font-weight:900">森川のLINE</a>でご相談ください。</p>
   </section>
 
   <!-- Q4 -->
@@ -254,10 +255,9 @@
     <p class="sub" id="whyC"></p>
     <div class="field" data-f="name"><label class="lb" for="name">お名前 <span class="req">必須</span></label><input type="text" id="name" autocomplete="name" placeholder="例：山田 太郎"><div class="err">お名前を入力してください</div></div>
     <div class="field" data-f="biz"><label class="lb" for="biz">事業所名 <span class="opt">任意</span></label><input type="text" id="biz" autocomplete="organization" placeholder="例：〇〇工務店"></div>
-    <div class="field" data-f="tel"><label class="lb" for="tel">電話番号</label><input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="例：090-1234-5678"><div class="err">電話番号を正しく入力してください</div></div>
-    <div class="field" data-f="mail"><label class="lb" for="mail">メールアドレス</label><input type="email" id="mail" autocomplete="email" inputmode="email" placeholder="例：yamada@example.com"><div class="err">メールアドレスを正しく入力してください</div></div>
-    <p class="or">電話かメール、どちらか1つで大丈夫です。</p>
-    <div class="err" id="eTM">電話番号かメールアドレスを、どちらか入力してください</div>
+    <div class="field" data-f="tel"><label class="lb" for="tel">電話番号 <span class="req">必須</span></label><input type="tel" id="tel" autocomplete="tel" inputmode="tel" placeholder="例：090-1234-5678"><div class="err">電話番号を入力してください</div></div>
+    <div class="field" data-f="mail"><label class="lb" for="mail">メールアドレス <span class="req">必須</span></label><input type="email" id="mail" autocomplete="email" inputmode="email" placeholder="例：yamada@example.com"><div class="err">メールアドレスを入力してください</div></div>
+    <div class="err" id="eTM"></div>
     <p class="use">ご記入の連絡先は、個別相談と、12/11のご案内にだけ使います。</p>
     <button type="button" class="btn" data-next>次へ</button>
   </section>
@@ -353,9 +353,8 @@
       var first=null, tel=v('tel'), mail=v('mail');
       function mark(id,ng){var fl=f.querySelector('.field[data-f="'+id+'"]'); fl.classList.toggle('bad',ng); if(ng&&!first) first=fl;}
       mark('name',!v('name'));
-      mark('tel',!!tel&&tel.replace(/[^0-9０-９]/g,'').length<9);
-      mark('mail',!!mail&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail));
-      if(!tel&&!mail){document.getElementById('eTM').classList.add('show'); if(!first) first=document.getElementById('eTM');}
+      mark('tel',tel.replace(/[^0-9０-９]/g,'').length<9);
+      mark('mail',!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail));
       if(first){first.scrollIntoView({behavior:'smooth',block:'center'}); return false;}
     }
     return true;
